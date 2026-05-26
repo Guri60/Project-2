@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Add Product</title>
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6">
+
+            <h1 class="mb-4">
+                Add Product
+            </h1>
+
+            <form action="/add-product" method="POST" enctype="multipart/form-data">
+
+                <div class="form-group">
+
+                    <label>Product Title</label>
+
+                    <input
+                        type="text"
+                        name="title"
+                        class="form-control"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Description</label>
+
+                    <textarea
+                        name="description"
+                        class="form-control"
+                        required
+                    ></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Price</label>
+
+                    <input
+                        type="number"
+                        name="price"
+                        class="form-control"
+                        required
+                    >
+
+                </div>
+
+<div class="form-group">
+    <label>Upload Image (from device)</label>
+    <input type="file" name="image" class="form-control">
+</div>
+
+<div class="text-center my-2">
+    <strong>OR</strong>
+</div>
+
+<div class="form-group">
+    <label>Paste Image URL (online image link)</label>
+    <input type="text" name="imageUrl" class="form-control"
+    placeholder="https://example.com/image.jpg">
+</div>
+
+                <button
+                    type="submit"
+                    class="btn btn-success btn-block"
+                >
+                    Add Product
+                </button>
+
+                <input type="file" name="image" class="form-control">
+
+<input type="text" name="imageUrl" class="form-control" placeholder="Image URL (optional)">
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
